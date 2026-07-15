@@ -1,0 +1,36 @@
+fastapi
+uvicorn[standard]
+celery[redis]
+redis
+
+# Audio processing
+audio-separator[gpu]
+deepfilternet
+rvc-python
+soundfile
+librosa
+numpy
+torch>=2.1,<2.2
+torchaudio>=2.1,<2.2
+
+# RVC transitive deps (not auto-installed with --no-deps)
+fairseq
+omegaconf
+hydra-core
+av
+faiss-cpu
+praat-parselmouth
+torchcrepe
+pyworld
+tqdm
+sacrebleu
+tensorboardX
+regex
+bitarray
+
+# Utilities
+python-multipart
+pydantic-settings
+loguru
+noisereduce
+setuptools<70
